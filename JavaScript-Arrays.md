@@ -1,23 +1,23 @@
 # JavaScript Arrays
 
 ### What are arrays?
-An array is a javascript object that enable the storing of collection of multiple items under a single name and has members for performing common array operations
+A javascript object called an array allows you to store a collection of several objects under a single name and provides members for performing standard array operations.
 
 ### Characteristics of arrays
-1. Arrays are resizeable and can contain a mix of different data types
-2. Arrays are not associative arrays
-3. Arrays are zero-indexed
-4. Array-copy operations create shallow copies
+1. Arrays can be resized and hold a variety of data kinds.
+2. Arrays do not constitute associative arrays.
+3. Arrays have a zero index
+4. Shallow copies are produced by array-copy operations.
 
 ```javascript
 const test_array = new Array('Pawpaw', 'Mango', 'Apple', 'Pear', 'Coconut')
 ```
 ### Array Properties
 
-1. Array.prototype.length: The length attribute is used to determine the length of the array ie the number of elements in an array. It can also be used to increase and decrease the length of the array
+1. Array.prototype.length: The length attribute is used to calculate the array's length, or the total number of entries. Additionally, it can be used to lengthen and shorten the array.
 2. get_Array\[@@species\]: Returnd the array constructor
 
-3. Array.prototype\[@@unscopables\]: Contains property names that were not included in the ECMAScript standard prior to the ES 2015 version and for with statement binding purpose.
+3. Array.prototype\[@@unscopables\]:Contains property names for statement binding and that were not part of the ECMAScript standard before the ES 2015 edition.
 ```javascript
 // Display the length of the array test_array
 console.log(test_array.length) // 4
@@ -28,86 +28,84 @@ console.log(test_array.length)
 // 6
 ```
 ### Array Methods
-- Array.from(): Creates a new Array instance from an array-like object or iterable object.
+- Array.from(): Creates a new instance of an Array from an object that resembles an array or an iterable object.
 
-- Array.isArray(): Returns true if the argument is an array, or false otherwise.
+- If the argument is an array, the function  Array.isArray() returns true; otherwise, it returns false.
 
-- Array.of(): Creates a new Array instance with a variable number of arguments, regardless of number or type of the arguments.
+- Array.of(): No of the quantity or nature of the parameters, this function creates a new instance of the Array class with a variable number of arguments.
 
-- Array.prototype.at(): Returns the array item at the given index. Accepts negative integers, which count back from the last item.
+- Array.prototype.at(): Returns the array element corresponding to the specified index. accepts negative integers that start counting at zero and go backward.
 
-- Array.prototype.concat(): Returns a new array that is the calling array joined with other array(s) and/or value(s).
+- The function Array.prototype.concat() creates a new array by joining the calling array with additional array(s) and/or values (s).
 
-- Array.prototype.copyWithin(): Copies a sequence of array elements within an array.
+- Array.prototype.copyWithin() copies an array's items one after the other.
 
-- Array.prototype.entries(): Returns a new array iterator object that contains the key/value pairs for each index in an array.
+- The function Array.prototype.entries() creates a new object of type array iterator with the key/value pairs for each index in the array.
 
-- Array.prototype.every(): Returns true if every element in the calling array satisfies the testing function.
+- Every element in the calling array must satisfy the testing function for the Array.prototype.every() function to return true.
 
-- Array.prototype.fill(): Fills all the elements of an array from a start index to an end index with a static value.
+- The function Array.prototype.fill() applies a static value to each element of an array from start to end.
 
-- Array.prototype.filter(): Returns a new array containing all elements of the calling array for which the provided filtering function returns true.
+- Returns a new array of all elements from the calling array for which the supplied filtering function returns true.
 
-- Array.prototype.find(): Returns the value of the first element in the array that satisfies the provided testing function, or undefined if no appropriate element is found.
+- Array.prototype.find(): Returns undefined if an appropriate element cannot be found, or the value of the first element in the array that meets the testing function specified.
 
-- Array.prototype.findIndex(): Returns the index of the first element in the array that satisfies the provided testing function, or -1 if no appropriate element was found.
+- Array.prototype.findIndex(): Returns -1 if no suitable element could be identified, or the index of the first element in the array that satisfies the testing method specified.
 
-- Array.prototype.findLast(): Returns the value of the last element in the array that satisfies the provided testing function, or undefined if no appropriate element is found.
+- Array.prototype.findLast(): Returns undefined if no suitable element could be identified, or the value of the last element in the array that fulfills the testing method specified.
 
-- Array.prototype.findLastIndex(): Returns the index of the last element in the array that satisfies the provided testing function, or -1 if no appropriate element was found.
+- Array.prototype.findLastIndex(): Returns -1 if no suitable element could be identified, or the index of the last element in the array that satisfies the testing method specified.
 
-- Array.prototype.flat(): Returns a new array with all sub-array elements concatenated into it recursively up to the specified depth.
+- Array.prototype.flat(): Returns a new array with all entries from sub-arrays up to the specified depth concatenated into it.
 
-- Array.prototype.flatMap(): Returns a new array formed by applying a given callback function to each element of the calling array, and then flattening the result by one level.
+- Array.prototype.flatMap(): Returns a new array created by running a callback function on each member of the calling array, flattening the result by one level, and then returning the new array.
 
-- Array.prototype.forEach(): Calls a function for each element in the calling array.
+- The forEach() method of an array prototype calls a function for each element in the calling array.
 
-- Array.prototype.group() Experimental: Groups the elements of an array into an object according to the strings returned by a test function.
+- Group.Array.prototype () Test method that groups the array's elements into an object in accordance with the strings it has returned.
 
-- Array.prototype.groupToMap() Experimental: Groups the elements of an array into a Map according to values returned by a test function.
+- The prototype group to map in array () Array elements are grouped into a Map in an experimental manner based on the results of a test function.
 
-- Array.prototype.includes(): Determines whether the calling array contains a value, returning true or false as appropriate.
+- Array.prototype.includes(): Checks to see if the calling array has a value and returns true or false depending on the result.
 
-- Array.prototype.indexOf(): Returns the first (least) index at which a given element can be found in the calling array.
+- Array.prototype.indexOf(): Returns the first (least) index in the caller array where a provided element can be found.
 
-- Array.prototype.join(): Joins all elements of an array into a string.
+- Array.prototype.join(): Concatenates all array elements into a single string.
 
-- Array.prototype.keys(): Returns a new array iterator that contains the keys for each index in the calling array.
+- Array.prototype.keys(): Returns a new iterator of an array that contains the keys for each index in the array that was called.
 
-- Array.prototype.lastIndexOf(): Returns the last (greatest) index at which a given element can be found in the calling array, or -1 if none is found.
+- Array.prototype.lastIndexOf(): Returns the last (largest) index in the calling array at which a specific element can be located, or -1 if none can be found.
 
-- Array.prototype.map(): Returns a new array containing the results of invoking a function on every element in the calling array.
+- Array.prototype.map(): This function returns a new array that contains the outcomes of performing a function on each element in the calling array.
 
-- Array.prototype.pop(): Removes the last element from an array and returns that element.
+- Array.prototype.pop(): Returns the element that was removed from an array's last element.
 
-- Array.prototype.push(): Adds one or more elements to the end of an array, and returns the new length of the array.
+- Array.prototype.push(): Increases the length of an array by adding one or more members to its end.
 
-- Array.prototype.reduce(): Executes a user-supplied "reducer" callback function on each element of the array (from left to right), to reduce it to a single value.
+- Array.prototype.reduce(): Reduces an array to a single value by calling a user-supplied "reducer" callback function on each element (from left to right).
+- Array.prototype.reduceRight(): Reduces each element of the array (from right to left) to a single value by using a user-supplied "reducer" callback function.
 
-- Array.prototype.reduceRight(): Executes a user-supplied "reducer" callback function on each element of the array (from right to left), to reduce it to a single value.
+- Reverses the order of the elements of an array in situ using the Array.prototype.reverse() method. (Last becomes first, first becomes the last.)
 
-- Array.prototype.reverse(): Reverses the order of the elements of an array in place. (First becomes the last, last becomes first.)
+- Array.prototype.shift(): Returns the element that was removed from an array after the first element was removed.
 
-- Array.prototype.shift(): Removes the first element from an array and returns that element.
+- Slices a portion of the caller array from the prototype array and returns a new array.
 
-- Array.prototype.slice(): Extracts a section of the calling array and returns a new array.
+- Array.prototype.some(): Returns true if the calling array contains at least one member that meets the testing function.
 
-- Array.prototype.some(): Returns true if at least one element in the calling array satisfies the provided testing function.
+- Array.prototype.sort(): Returns the array after sorting the array's items in situ.
 
-- Array.prototype.sort(): Sorts the elements of an array in place and returns the array.
+- Adding and/or removing members from an array using Array.prototype.splice().
 
-- Array.prototype.splice(): Adds and/or removes elements from an array.
+- Array.prototype.toLocaleString(): Produces a localized string that encapsulates the components of the array being called as well as the array itself. replaces the call to Object.prototype.toLocaleString().
 
-- Array.prototype.toLocaleString(): Returns a localized string representing the calling array and its elements. Overrides the Object.prototype.toLocaleString() method.
+- Array.prototype.toString(): Produces a string that contains the items of the array being called. replaces the call to Object.prototype.toString().
 
-- Array.prototype.toString(): Returns a string representing the calling array and its elements. Overrides the Object.prototype.toString() method.
+– Array.prototype.unshift(): Increases the number of elements at the front of an array and returns the array's new length.
 
-- Array.prototype.unshift(): Adds one or more elements to the front of an array, and returns the new length of the array.
+- The function Array.prototype.values() returns a new object that is an array iterator and contains the values for each index in the array.
 
-- Array.prototype.values(): Returns a new array iterator object that contains the values for each index in the array.
-
-- Array.prototype[@@iterator](): An alias for the values() method by default.
-
+- By default, the values() method has an alias of the form Array.prototype[@@iterator]().
 ``` javascript
 // Testing some of the mentioned methods
 // Using Test Array declared at the begining of the article
@@ -125,5 +123,4 @@ const sam2 = JSON.parse(JSON.stringify(sam))
 ```
 ### Note
 
-Static methods are those methods that can be called without an array instance while intance method are those methods that has to be called from an array instance
-
+The difference between static and instance methods is that the latter must be called from an array instance while the former can be called without one.
